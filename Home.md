@@ -10,6 +10,6 @@ This also means that you can generate figures on the remote server, save them to
 
 This also permits using PyCharm's built in debugger to step through the code line by line which is very nice as well as a great GUI for git.
 
-Documentation for configuring a deployment server: https://www.jetbrains.com/help/pycharm/creating-a-remote-server-configuration.html
+[Documentation for configuring a remote deployment server](https://www.jetbrains.com/help/pycharm/creating-a-remote-server-configuration.html)
 
-Documentation for configuring a remote interpreter: https://www.jetbrains.com/help/pycharm/configuring-remote-interpreters-via-ssh.html
+[Documentation for configuring a remote interpreter](https://www.jetbrains.com/help/pycharm/configuring-remote-interpreters-via-ssh.html)
